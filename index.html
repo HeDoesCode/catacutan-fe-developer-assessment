@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FE Test</title>
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 class="app_title">Game <span id="title_accent">Haven</span></h1>
+        <p class="app_subtitle">Your Ultimate Destination for the Best in Gaming Gear, New Releases, & Classic Favorites!</p>
+      </header>
+
+      <nav>
+        <ul>
+          <li>
+            <button id="home_btn" class="active">Home</button>
+          </li>
+          <li>
+            <button id="trending_btn">Trending</button>
+          </li>
+        </ul>
+      </nav>
+
+      <section class="card_grid" id="home">
+        <article class="card">
+          <img src="https://picsum.photos/300/200?random=1" alt="game image" class="card_image" />
+          <div class="card_info">
+            <h3 class="card_title">Starfall Odyssey</h3>
+            <p class="card_developer">Nebula Interactive</p>
+            <span>
+              <h4 class="card_rating">9.3/10 Ratings</h4>
+              <h4 class="card_price">₱ 49.99</h4>
+            </span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/300/200?random=2" alt="game image" class="card_image" />
+          <div class="card_info">
+            <h3 class="card_title">Dungeon Breaker: Reborn</h3>
+            <p class="card_developer">Blackstone Studios</p>
+            <span>
+              <h4 class="card_rating">8.7/10 Ratings</h4>
+              <h4 class="card_price">₱ 29.99</h4>
+            </span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/300/200?random=3" alt="game image" class="card_image" />
+          <div class="card_info">
+            <h3 class="card_title">Circuit Rush</h3>
+            <p class="card_developer">Hyperdrive Games</p>
+            <span>
+              <h4 class="card_rating">8.9/10 Ratings</h4>
+              <h4 class="card_price">₱ 19.99</h4>
+            </span>
+          </div>
+        </article>
+      </section>
+
+      <section class="card_grid" id="trending">
+        <article class="card">
+          <img src="https://picsum.photos/300/200?random=4" alt="game image" class="card_image" />
+          <div class="card_info">
+            <h3 class="card_title">Mystic Realms</h3>
+            <p class="card_developer">Silver Forge Studios</p>
+            <span>
+              <h4 class="card_rating">8.5/10</h4>
+              <h4 class="card_price">₱ 39.99</h4>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/300/200?random=5" alt="game image" class="card_image" />
+          <div class="card_info">
+            <h3 class="card_title">Phantom Drift</h3>
+            <p class="card_developer">Lunar Pixel Studios</p>
+            <span>
+              <h4 class="card_rating">8.8/10 Ratings</h4>
+              <h4 class="card_price">₱ 39.99</h4>
+            </span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://picsum.photos/300/200?random=6" alt="game image" class="card_image" />
+          <div class="card_info">
+            <h3 class="card_title">Chrono Blades</h3>
+            <p class="card_developer">Ironbyte Entertainment</p>
+            <span>
+              <h4 class="card_rating">9.1/10 Ratings</h4>
+              <h4 class="card_price">₱ 59.99</h4>
+            </span>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+  <script src="script.js"></script>
+</html>

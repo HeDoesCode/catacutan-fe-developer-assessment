@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background-color: #f4f4f4;
+}
+
+header {
+  padding: 2rem 1rem;
+}
+
+.app_title,
+.app_subtitle {
+  text-align: center;
+}
+
+.app_title {
+  margin-bottom: 0.5rem;
+}
+
+#title_accent {
+  color: #785589;
+}
+
+.app_subtitle {
+  font-weight: bold;
+  color: gray;
+}
+
+/* Nav Styles */
+nav {
+  display: flex;
+  justify-content: center;
+}
+nav > ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+nav button {
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  padding: 1rem 2rem;
+  background: none;
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+
+nav button:hover {
+  cursor: pointer;
+  background-color: rgb(206, 206, 206);
+}
+
+nav .active {
+  color: white;
+  background-color: #785589;
+}
+
+nav .active:hover {
+  color: white;
+  background-color: #785589b4;
+}
+
+/* Card Styles */
+.card_grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+  padding: 2rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 8px 12px -6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+  text-overflow: ellipsis;
+}
+
+.card:hover {
+  transform: translateY(-1rem);
+}
+
+.card_image {
+  width: 100%;
+  border-radius: 6px 6px 0px 0px;
+}
+
+.card_info {
+  padding: 1rem;
+}
+
+.card_title {
+  font-size: 1.5rem;
+}
+
+.card_developer {
+  font-size: 1rem;
+  font-weight: bold;
+  color: gray;
+}
+
+.card_info > span {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 1rem;
+}
+
+.card_price {
+  font-size: 1.5rem;
+  color: #785589;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+}
+
+/* Media Queries */
+@media (min-width: 768px) {
+  .card_grid {
+    width: 80%;
+    margin: auto;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card_grid {
+    width: 75%;
+    margin: auto;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
